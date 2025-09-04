@@ -11,11 +11,11 @@ const Hero: React.FC = () => {
     {
       image: "/Portfolio/Soluciones-avanzadas-cover.png",
       title: "SOLUCIONES AVANZADAS",
-      description: "Conectamos tu negocio con el mundo",
+      description: "Conectamos tu negocio con el mundo, de manera segura y eficiente",
     },
     {
-      image: "/Portfolio/Soluciones-informaticas-cover.png",
-      title: "SOLUCIONES INFORMÁTICAS",
+      image: "/Portfolio/Infraestructura-inteligente-cover.png",
+      title: "INFRAESTRUCTURA INTELIGENTE",
       description: "Tecnología verde para un futuro digital sostenible",
     },
   ];
