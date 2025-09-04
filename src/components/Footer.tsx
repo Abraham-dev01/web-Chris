@@ -3,7 +3,7 @@ import FooterSocials from './Footersocials';
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-800 text-white py-12 px-4 ">
+    <footer className="bg-black text-white py-12 px-4 ">
       <div className="container mx-auto">
         <div className="flex flex-col md:flex-row justify-between">
           <div className="mb-8 md:mb-0">
