@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from "react";
 
-const Hero: React.FC = () => {
+const Inicio: React.FC = () => {
   const slides = [
     {
       image: "/Portfolio/Soluciones-empresariales-cover.jpg",
       title: "SOLUCIONES EMPRESARIALES",
       description:
         "Centros de datos con los más altos estándares de seguridad y eficiencia",
+      link: "/Empresariales_content"
     },
     {
       image: "/Portfolio/Soluciones-avanzadas-cover.png",
@@ -24,7 +25,16 @@ const Hero: React.FC = () => {
   const slideCount = slides.length;
 
   return (
+    
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
+
+      <div className="relative z-30 w-full max-w-7xl mx-auto px-4 mb-130 mt-16">
+        <h2 className="text-4xl md:text-6xl font-bold text-white text-center">
+          SERVICIOS
+        </h2>
+        <div className="w-30 h-1 bg-blue-500 mx-auto mt-4"></div>
+      </div>
+      
       {/* Carrusel principal */}
       <div className="absolute inset-0 z-0 w-full h-full overflow-hidden">
         <div
@@ -113,4 +123,4 @@ const Hero: React.FC = () => {
   );
 };
 
-export default Hero;
+export default Inicio;

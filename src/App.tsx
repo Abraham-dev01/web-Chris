@@ -1,7 +1,8 @@
 import React from 'react';
 import Header from './components/Header';
-import Hero from './components/Hero';
+import Inicio from './components/Inicio';
 import Services from './components/Services';
+import Empresariales_content from './components/Empresariales_content';
 import Projects from './components/Projects';
 import Team from './components/Team';
 import Contact from './components/Contact';
@@ -11,7 +12,8 @@ const App: React.FC = () => {
   return (
     <div className="App">
       <Header />
-      <Hero />
+      <Inicio />
+      <Empresariales_content />
       <Services />
       <Projects />
       <Team />
